@@ -1,0 +1,8 @@
+{
+  "name": "Kids Tuition & Enrichment Schedule Maker",
+  "description": "Customize classes, color categories, pickup people & locations in a 100% vector printable weekly schedule for US Letter and A4.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
